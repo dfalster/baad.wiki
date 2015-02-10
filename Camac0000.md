@@ -10,7 +10,7 @@
 
 **Address:**
 
-- Department of Biological Sciences, Macquarie University, NSW 2109, Australia
+- Biological Sciences, Macquarie University NSW 2109, Australia
 
 ## Data source
 

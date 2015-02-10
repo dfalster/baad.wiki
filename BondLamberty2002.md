@@ -4,7 +4,7 @@
 
 ## Contact Information
 
-**Data contributor:** Benjamin Bond-Lamberty
+**Data contributor:** Ben Bond-Lamberty
 
 **Email:** bondlamberty@pnnl.gov
 

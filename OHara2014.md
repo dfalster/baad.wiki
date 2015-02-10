@@ -10,7 +10,7 @@
 
 **Address:**
 
-- Dept of Environmental Science, Policy, & Management, UC Berkeley, 130 Mulford Hall #3114, Berkeley, CA 94720, USA
+- Dept of Environmental Science, Policy, & Management, University of California, Berkeley, CA 94720, USA
 - University of California Berkeley, Center for Forestry, 4501 Blodgett Forest Road, Georgetown CA 95634, USA
 
 ## Data source

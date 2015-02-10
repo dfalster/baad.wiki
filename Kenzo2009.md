@@ -6,12 +6,12 @@
 
 **Data contributor:** Tanaka Kenzo, Tomoaki Ichie
 
-**Email:** mona@affrc.go.jp,  ichie@kochi-u.ac.jp
+**Email:** mona@affrc.go.jp, ichie@kochi-u.ac.jp
 
 **Address:**
 
 - Bureau of International Partnership, Forestry and Forest Products Research Institute, Tsukuba, Ibaraki, 305-8687, Japan
--  Faculty of Agriculture, Kochi University, Nankoku, 783-8502, Japan
+- Faculty of Agriculture, Kochi University, Nankoku, 783-8502, Japan
 
 ## Data source
 

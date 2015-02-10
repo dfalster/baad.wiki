@@ -4,7 +4,7 @@
 
 ## Contact Information
 
-**Data contributor:** Masae I. Ishihara, Tohru Umehara, Masahiro Nagano
+**Data contributor:** Masae I. Ishihara, Toru Umehara, Masahiro Nagano
 
 **Email:** masaish.n@gmail.com, umehara@silk.ocn.ne.jp, mnagano@sannet.ne.jp
 
@@ -91,7 +91,7 @@ The growing conditions of sampled plants was:
 
 ## Methods used
 
-**Sampling strategy**: Sampling was conducted by Masahito Nishioka, Tohru Umehara, and Masahiro Nagano in June 1979 in a secondary forest at Mt. Minoh, Japan. All trees on the 10 m x 10 m sampling plot were cut at ground level (Nishioka et al. 1982). Stem diameter and tree height were measured. Sample trees were then treated with the stratified clip technique by cutting them into parts contained in horizontal layers of 0-0.3 m, 0.3-1.3 m, 1.3-2.8 m, and at intervals of 1.5 m upward. Multiple-stemmed trees were excluded for this data paper.
+**Sampling strategy**: Sampling was conducted by Masahito Nishioka, Toru Umehara, and Masahiro Nagano in June 1979 in a secondary forest at Mt. Minoh, Japan. All trees on the 10 m x 10 m sampling plot were cut at ground level (Nishioka et al. 1982). Stem diameter and tree height were measured. Sample trees were then treated with the stratified clip technique by cutting them into parts contained in horizontal layers of 0-0.3 m, 0.3-1.3 m, 1.3-2.8 m, and at intervals of 1.5 m upward. Multiple-stemmed trees were excluded for this data paper.
 
 **Leaf area**: Projected leaf area was estimated from fresh mass of leaves and leaf area/leaf mass ratios obtained from subsamples (Nishioka et al. 1982). Subsamples were collected from each layer and each tree. Leaf area was measured by a photoelectric planimeter.
 

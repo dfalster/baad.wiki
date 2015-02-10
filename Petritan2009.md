@@ -6,7 +6,7 @@
 
 **Data contributor:** Any Mary Petritan
 
-**Email:** apetrit@gmail.com
+**Email:** apetritan@gmail.com
 
 **Address:**
 

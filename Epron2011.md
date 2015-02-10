@@ -10,7 +10,7 @@
 
 **Address:**
 
-- CIRAD, UMR Eco&Sols, 2 place Viala, Bat. 12, 34060 Montpellier cedex 2, France.
+- CIRAD, UMR Eco&Sols, 2 Place Viala - bat 12, 34060 Montpellier Cedex 02, France
 
 ## Data source
 

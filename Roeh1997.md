@@ -4,7 +4,7 @@
 
 ## Contact Information
 
-**Data contributor:** Doug Maguire
+**Data contributor:** Douglas A. Maguire
 
 **Email:** doug.maguire@oregonstate.edu
 

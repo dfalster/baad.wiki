@@ -4,7 +4,7 @@
 
 ## Contact Information
 
-**Data contributor:** Ignacio Santa-Regina Rodríguez
+**Data contributor:** Ignacio Santa-Regina
 
 **Email:** ignacio.santaregina@irnasa.csic.es
 
